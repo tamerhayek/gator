@@ -20,6 +20,7 @@
 	},
 	"dependencies": {
 		"drizzle-orm": "^0.44.4",
+		"fast-xml-parser": "^4.5.1",
 		"postgres": "^3.4.7"
 	}
 }
